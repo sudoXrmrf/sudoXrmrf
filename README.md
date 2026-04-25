@@ -1,36 +1,192 @@
-# ⚡ root@sudoXrmrf:~# whoami
-
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF00&background=00000000&vCenter=true&width=500&lines=Initializing+system...;Welcome+to+my+digital+footprint.;Ethical+Hacker+%7C+Network+Explorer;Executing+payload...;Access+Granted." alt="Typing SVG" />
-</p>
-
-```text
-Status     : New to the industry, hungry for root access.
-Location   : The Grid.
-Objectives : Master network security, build robust backends, and break things ethically.
+<!-- HEADER BLOCK -->
+<div align="center">
 
 ```
+███████╗██╗   ██╗██████╗  ██████╗ ██╗  ██╗██████╗ ███╗   ███╗██████╗ ███████╗
+██╔════╝██║   ██║██╔══██╗██╔═══██╗╚██╗██╔╝██╔══██╗████╗ ████║██╔══██╗██╔════╝
+███████╗██║   ██║██║  ██║██║   ██║ ╚███╔╝ ██████╔╝██╔████╔██║██████╔╝█████╗
+╚════██║██║   ██║██║  ██║██║   ██║ ██╔██╗ ██╔══██╗██║╚██╔╝██║██╔══██╗██╔══╝
+███████║╚██████╔╝██████╔╝╚██████╔╝██╔╝ ██╗██║  ██║██║ ╚═╝ ██║██║  ██║██║
+╚══════╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝
+```
 
-👁️ [ reconnaissance ]
-I'm sudoXrmrf. I'm actively exploring the intersections of software development and ethical hacking. Transitioning deeply into the cybersecurity space, I treat every system as a puzzle waiting to be reverse-engineered. If I'm not writing code, I'm analyzing network traffic or documenting vulnerabilities.
-⚔️ [ current_loadout ] // Tech & Tools
-My primary workspace is built around execution and documentation.
-Languages & Frameworks: Python, Django, Bash
-Security & OS: Kali Linux, Network Architecture
-Workflow: VS Code (Execution & Labs), Obsidian (Knowledge Base / Second Brain), GitHub (Version Control)
-<p align="left">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=python,django,linux,bash,vscode,obsidian,github&theme=dark" />
-</a>
-</p>
-🎯 [ mission_objective ] // The Journey
-Current Phase: Grinding through CTFs and practice labs to build a solid offensive and defensive foundation.
-The Plan: Leveling up my skills in web application penetration testing, developing secure backend systems with Python/Django, and building out a comprehensive, automated workflow for security analysis.
-Eagerness: I build to understand how things work, and I break things to understand how they fail. Always open to collaborate on open-source infosec tools.
-📊 [ telemetry ] // System Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sudoXrmrf&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-</p>
-📡 [ ping_me ]
-CTF Profile: TryHackMe | sudoXrmrf (Link your TryHackMe public profile here)
-Drop a payload: [Insert Anonymous Email Here]
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kali%3A~%23+whoami;%3E+sudoXrmrf;Ethical+Hacker+%7C+CTF+Player+%7C+Cybersecurity+Student;%3E+chmod+%2Bx+./future.sh+%26%26+./future.sh;%3E+Currently+learning...+offensive+security)](https://git.io/typing-svg)
+
+<img src="https://komarev.com/ghpvc/?username=sudoXrmrf&label=PROFILE+VIEWS&color=39ff14&style=flat-square" />
+&nbsp;
+<img src="https://img.shields.io/badge/STATUS-learning%20%7C%20hacking-39ff14?style=flat-square&logo=gnu-bash&logoColor=black" />
+&nbsp;
+<img src="https://img.shields.io/badge/OPSEC-maintained-39ff14?style=flat-square&logo=tor-project&logoColor=black" />
+
+</div>
+
+---
+
+<!-- ABOUT SECTION -->
+<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHVlb3RwdHZlZWVobGdjMXhrN3BwNnFzeWI0OXN5dnkxMjM1NXM2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+```bash
+┌──(sudoXrmrf㉿kali)-[~]
+└─$ cat about.txt
+```
+
+```yaml
+alias     : sudoXrmrf
+role      : Ethical Hacker in Training
+focus     : Network Security | Penetration Testing
+platform  : TryHackMe | HackTheBox (soon)
+tools     : Kali Linux, Python, Bash
+brain     : Obsidian Second Brain
+learning  : OWASP Top 10, CTF Methodology
+motto     : "break to understand, understand to protect"
+```
+
+```bash
+└─$ █
+```
+
+<br clear="right"/>
+
+---
+
+<!-- SKILLS / TECH STACK -->
+## `> ls -la ./skills`
+
+<div align="center">
+
+**[ OFFENSIVE & SECURITY ]**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white)
+
+**[ SCRIPTING & DEV ]**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+**[ WORKFLOW & TOOLS ]**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+<!-- CURRENT MISSION -->
+## `> cat ./current_mission.log`
+
+```
+[*] Initializing learning path...
+[+] Module 1: Linux Fundamentals ............. [ACTIVE]
+[+] Module 2: Network Recon & OSINT .......... [ACTIVE]
+[+] Module 3: Web Application Security ....... [QUEUED]
+[+] Module 4: Exploitation Basics ............ [QUEUED]
+[+] Module 5: CTF - Beginner Rooms ........... [ONGOING]
+[>] Current objective: Build methodology. Stack rooms. Level up.
+```
+
+---
+
+<!-- GITHUB STATS -->
+## `> sudo cat /proc/github_stats`
+
+<div align="center">
+
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=sudoXrmrf&show_icons=true&theme=chartreuse-dark&bg_color=0d1117&hide_border=true&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9&ring_color=39FF14" />
+&nbsp;
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoXrmrf&layout=compact&theme=chartreuse-dark&bg_color=0d1117&hide_border=true&title_color=39FF14&text_color=c9d1d9" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sudoXrmrf&theme=chartreuse-dark&background=0d1117&hide_border=true&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" />
+
+</div>
+
+---
+
+<!-- TRYHACKME PROFILE -->
+## `> curl https://tryhackme.com/api/user/sudoXrmrf`
+
+<div align="center">
+
+<!-- Replace YOUR_THM_ID with your actual TryHackMe user ID after registration -->
+<img src="https://tryhackme-badges.s3.amazonaws.com/sudoXrmrf.png" alt="TryHackMe Badge" />
+
+> 🔴 *Badge loads automatically once TryHackMe account is active under this alias.*
+
+</div>
+
+---
+
+<!-- ACTIVITY GRAPH -->
+## `> git log --all --graph`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sudoXrmrf&theme=react-dark&bg_color=0d1117&color=39FF14&line=39FF14&point=ffffff&hide_border=true" />
+
+</div>
+
+---
+
+<!-- SNAKE ANIMATION -->
+## `> sudo watch -n 1 'cat /proc/contributions'`
+
+<div align="center">
+
+<!-- Enable this by setting up the GitHub Actions workflow for snake generation -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudoXrmrf/sudoXrmrf/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudoXrmrf/sudoXrmrf/output/github-contribution-grid-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/sudoXrmrf/sudoXrmrf/output/github-contribution-grid-snake.svg" />
+</picture>
+
+> ⚡ *Snake animation requires the GitHub Actions workflow setup. Instructions in the [SETUP.md](./SETUP.md).*
+
+</div>
+
+---
+
+<!-- CONTACT / FOOTER -->
+## `> finger sudoXrmrf`
+
+<div align="center">
+
+```
+Login: sudoXrmrf                        Name: [REDACTED]
+Directory: /home/sudoXrmrf              Shell: /bin/bash
+Last login: [NOW] from [ENCRYPTED]
+No mail.
+
+Reach me at:
+```
+
+[![ProtonMail](https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:sudoxrmrf@proton.me)
+&nbsp;
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/sudoXrmrf)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sudoXrmrf)
+
+<br/>
+
+```
+[ process complete ] — sudoXrmrf@kali:~$ exit
+Connection closed.
+```
+
+</div>
+
+---
+
+<div align="center">
+<sub>
+⚠️ <i>All activities conducted under this alias are for ethical, educational, and authorized purposes only.</i> ⚠️
+</sub>
+</div>
